@@ -1,0 +1,25 @@
+ body { font-family: 'Helvetica Neue', Arial, sans-serif; }
+  .hero {
+    background-color: #27292c;
+    color: #ffffff;
+    padding: 90px 0;
+    text-align: center;
+  }
+  img{
+    border-radius: 8px;
+
+  }
+  .boder:hover{
+   transform: translateY(-8px); 
+    box-shadow: 0 15px 40px rgba(0, 0, 0, o.35);
+  }
+  .card { border-radius: 8px; }
+  /* .card:hover{ 
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, o.35);
+  } */
+  .rating .fa-star { color: #ffc107; font-size: 0.85rem; }
+  .old-price { text-decoration: line-through; color: #b02424; margin-right: 8px; }
+  .new-price { color: #15a54a; margin-right: 8px;}
+  .btn-outline-dark { border-radius: 8px; }
+  
